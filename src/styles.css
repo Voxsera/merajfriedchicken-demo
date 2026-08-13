@@ -1,0 +1,103 @@
+@import 'tailwindcss';
+
+:root {
+  --color-red: #8f151b;
+  --color-orange: #f26b21;
+  --color-off-white: #fff3df;
+  --color-near-black: #140909;
+  --color-gold: #f6b334;
+  --color-cream: #fff8ec;
+  --color-ink-soft: #3a2420;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  color: var(--color-near-black);
+  background: var(--color-cream);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-near-black);
+}
+
+.food-shadow {
+  box-shadow:
+    0 34px 80px rgba(20, 9, 9, 0.32),
+    0 12px 24px rgba(143, 21, 27, 0.22);
+}
+
+.hero-glow {
+  background:
+    radial-gradient(circle at 72% 26%, rgba(246, 179, 52, 0.42), transparent 24rem),
+    radial-gradient(circle at 18% 20%, rgba(242, 107, 33, 0.32), transparent 22rem),
+    linear-gradient(135deg, #160707 0%, #43100f 42%, #8f151b 100%);
+}
+
+.subtle-float {
+  animation: subtle-float 5.5s ease-in-out infinite;
+}
+
+@keyframes subtle-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+.animate-accordion-down {
+  animation: accordion-down 0.22s ease-out;
+}
+
+.animate-accordion-up {
+  animation: accordion-up 0.22s ease-out;
+}
